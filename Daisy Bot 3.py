@@ -73,7 +73,7 @@ login_label.pack(side='left')
  
 login_entry = ttk.Entry(login_section, style='TEntry')
 login_entry.pack(side='left')
-login_entry.insert(0, "97011152")  # Pre-fill with login value
+login_entry.insert(0, "Place login here")  # Pre-fill with login value
  
 # Password Section
 password_section = ttk.Frame(controls_frame, style='TFrame')
@@ -84,7 +84,7 @@ password_label.pack(side='left')
  
 password_entry = ttk.Entry(password_section, style='TEntry', show='*')
 password_entry.pack(side='left')
-password_entry.insert(0, "Josh2022569.")  # Pre-fill with password value
+password_entry.insert(0, "Place Passeord here")  # Pre-fill with password value
  
 # Server Section
 server_section = ttk.Frame(controls_frame, style='TFrame')
